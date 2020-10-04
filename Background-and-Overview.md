@@ -6,6 +6,8 @@ Founded in 1992 at Bram College, the goal of our database is to track the declin
 
 A shining beacon in the field of mental health testing, The CDGb program has been cited in over 217 journal articles (237 - including films). 
 
+## How does it work?
+
 We will start off the questionnaire by establishing a baseline sanity for each 'volunteer'. 
 
 * Depending on the response, the questionnaire will adapt to and challenge the participant.
