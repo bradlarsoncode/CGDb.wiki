@@ -23,8 +23,8 @@ Our program has been refined for over 28 years, _there are no glitches or mistea
 
 ## How it is made:
 
-* The database will have an Auth to track the progress and data of the participant.
-* Questions will adapt to the user based on their current sanity score.
+* The database will have an Auth to establish the starting sanity score of the user. 
+* Questions will adapt to the user based on their current sanity score, which will increase or decrease through the exam.
 * Animated JS/CSS are used to create challenges for the examinee.
 * Sound elements can be incorporated for multi-sensory testing. 
 
