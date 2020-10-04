@@ -2,7 +2,7 @@
 
 Founded in 1992 at Bram College, the goal of our database is to track the decline of mental health through a series of questions targeting the sanity of the participant. 
 
-A # shining beacon in the field of mental health testing, our program has been cited in 217 journal articles (## 237 - including films). 
+A shining beacon in the field of mental health testing, The CDGb program has been cited in over 217 journal articles (237 - including films). 
 
 We will start off the questionnaire by establishing a baseline sanity for each 'volunteer'. 
 
@@ -14,17 +14,15 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
 Our program has been tested for 28 years, there are no glitches or misteaks.
 
-
-
 The only way through is forward, the only way back is through. 
 
 Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
-Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+# Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
-Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+## Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
-Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
 Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
