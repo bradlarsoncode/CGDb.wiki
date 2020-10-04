@@ -1,14 +1,12 @@
-Welcome to the Cognitive Genetics Database. Founded in 1992 at Bram College, the goal of our database is to track the decline of mental health through a series of questions targeting the sanity of the participant. 
+**Welcome to the Cognitive Genetics Database**. Founded in 1992 at Bram College, the goal of our database is to track the decline of mental health through a series of questions targeting the sanity of the participant. 
 
 We will start off the questionnaire by establishing a baseline sanity for each 'volunteer'. 
 
-Depending on the response, the questionnaire will adapt to and challenge the participant.
+* Depending on the response, the questionnaire will adapt to and challenge the participant.
 
-If you find yourself having fun, you're doing something wrong. 
+* If you find yourself having fun, you're doing something wrong. 
 
 Our program has been tested for 28 years, there are no glitches or misteaks.
-
-#FFF5F5
 
 A shining beacon in the field of mental health testing, our program has been cited in 217 journal articles (237 - including films). 
 
