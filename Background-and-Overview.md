@@ -12,11 +12,11 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
 * If you find yourself having fun, you're doing something wrong. 
 
-Our program has been tested for 28 years, there are no glitches or misteaks.
+Our program has been tested for 28 years, _there are no glitches or misteaks._
 
 The only way through is forward, the only way back is through. 
 
-Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+ 
 
 # Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
