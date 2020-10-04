@@ -14,13 +14,17 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
     *  Remember to answer truthfully, the doctors will be reviewing your results!
 
-* If you find yourself having fun, you're doing something wrong. 
+* If you find yourself having fun, you're doing something wrong.
 
-* Answer all questions honestly, we will know if you're lying.
+
+***
+ 
+
+### * Answer all questions honestly, we will know if you're lying.
 
 * IF you find yourself struggling with any part of the questionnaire, remember, it's all your mother's fault. 
 
-***
+
 
 
 Our program has been refined for over 28 years, _there are no glitches or misteaks._
@@ -28,19 +32,16 @@ Our program has been refined for over 28 years, _there are no glitches or mistea
 The only way through is forward, the only way back is through. 
 
 
-### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+### Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
-### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+### Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
-### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+### Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
-### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+### Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
-### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+### Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
-### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+### Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
-### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
-
-### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
-
+### Thank you for your interest in our program. Your participation is appreciated and mandatory.  
