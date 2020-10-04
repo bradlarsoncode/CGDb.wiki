@@ -23,8 +23,7 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 Please answer all questions honestly... we will know if you are lying. :-)
 
 IF you find yourself struggling with any part of the questionnaire, remember, 
-
-****it's all your mother's fault. 
+**it's all your mother's fault.**
 
 
 
