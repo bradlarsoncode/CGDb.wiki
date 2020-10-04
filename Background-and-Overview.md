@@ -16,7 +16,7 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
 Our program has been refined for over 28 years, _there are no glitches or misteaks._
 
-* If you find yourself having fun, you're doing something wrong.
+* _IF_ you find yourself having fun, you're doing something wrong.
 
 
 ***
