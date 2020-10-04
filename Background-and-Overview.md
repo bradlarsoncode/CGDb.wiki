@@ -8,7 +8,7 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
 * Depending on the response, the questionnaire will adapt to and challenge the participant.
 
-** Remember to answer truthfully, the doctors will be reviewing your results!
+    *  Remember to answer truthfully, the doctors will be reviewing your results!
 
 * If you find yourself having fun, you're doing something wrong. 
 
