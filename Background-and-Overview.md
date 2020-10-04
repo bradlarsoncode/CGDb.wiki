@@ -16,7 +16,7 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
 * If you find yourself having fun, you're doing something wrong. 
 
-* ****Answer all questions honestly, we will know if you're lying.
+* **Answer all questions honestly, we will know if you're lying.
 
 * IF you find yourself struggling with any part of the questionnaire, remember, it's all your mother's fault. 
 
