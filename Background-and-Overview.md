@@ -14,6 +14,8 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
     *  Remember to answer truthfully, the doctors will be reviewing your results!
 
+Our program has been refined for over 28 years, _there are no glitches or misteaks._
+
 * If you find yourself having fun, you're doing something wrong.
 
 
@@ -28,10 +30,14 @@ IF you find yourself struggling with any part of the questionnaire, remember,
 
 
 
-Our program has been refined for over 28 years, _there are no glitches or misteaks._
+***
+
+
 
 The only way through is forward, the only way back is through. 
 
+
+***
 
 ## Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
