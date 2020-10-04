@@ -20,6 +20,9 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
 * IF you find yourself struggling with any part of the questionnaire, remember, it's all your mother's fault. 
 
+***
+
+
 Our program has been refined for over 28 years, _there are no glitches or misteaks._
 
 The only way through is forward, the only way back is through. 
