@@ -20,19 +20,20 @@ Our program has been refined for over 28 years, _there are no glitches or mistea
 
 
 ***
- 
 
-Please answer all questions honestly... we will know if you are lying :-)
+## How it is made:
+
+* The database will have an Auth to track the progress and data of the participant.
+* Questions will adapt to the user based on their current sanity score.
+* Animated JS/CSS are used to create challenges for the examinee.
+* Sound elements can be incorporated for multi-sensory testing. 
 
 _IF_ you find yourself struggling with any part of the questionnaire, remember, 
 **it's all your mother's fault.**
 
-
-
+Please answer all questions honestly... we will know if you are lying :-)
 
 ***
-
-
 
 The only way through is forward, the only way back is through. 
 
