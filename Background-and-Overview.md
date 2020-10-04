@@ -40,7 +40,9 @@ The only way through is forward, the only way back is through.
 
 ## Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
-### Thank you for your interest in our program. Your participation is appreciated and mandatory.  
+### Thank you for your interest in our program. Your participation is appreciated and mandatory. 
+
+Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
 # Thank you for your interest in our program. Your participation is appreciated and mandatory.  
 
