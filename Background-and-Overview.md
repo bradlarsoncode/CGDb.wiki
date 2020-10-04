@@ -1,8 +1,8 @@
 **Welcome to the Cognitive Genetics Database**. 
 
-![](https://webfilms-films.s3.amazonaws.com/github/bramcollege.png)
-
 Founded in 1992 at Bram College, the goal of our database is to track the decline of mental health through a series of questions targeting the sanity of the participant. 
+
+![](https://webfilms-films.s3.amazonaws.com/github/bramcollege.png)
 
 A shining beacon in the field of mental health testing, The CDGb program has been cited in over 217 journal articles (237 - including films). 
 
