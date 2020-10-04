@@ -4,7 +4,10 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
 Depending on the response, the questionnaire will adapt to and challenge the participant.
 
+If you find yourself having fun, you're doing something wrong. 
+
 Our program has been tested for 28 years, there are no glitches or misteaks.
+
 
 A shining beacon in the field of mental health testing, our program has been cited in 217 journal articles (237 - including films). 
 
