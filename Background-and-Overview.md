@@ -22,7 +22,7 @@ Our program has been refined for over 28 years, _there are no glitches or mistea
 ***
  
 
-Please answer all questions honestly... we will know if you are lying. :-)
+Please answer all questions honestly... we will know if you are lying :-)
 
 IF you find yourself struggling with any part of the questionnaire, remember, 
 **it's all your mother's fault.**
