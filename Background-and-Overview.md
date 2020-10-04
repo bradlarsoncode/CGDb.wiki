@@ -12,21 +12,18 @@ We will start off the questionnaire by establishing a baseline sanity for each '
 
 * If you find yourself having fun, you're doing something wrong. 
 
-Our program has been tested for 28 years, _there are no glitches or misteaks._
+Our program has been refined for over 28 years, _there are no glitches or misteaks._
+
+IF you find yourself struggling with any part of the questionnaire, remember, it's all your mother's fault. 
 
 The only way through is forward, the only way back is through. 
 
- 
-
-# Thank you for your interest in our program. Your participation is mandatory and appreciated.  
-
-## Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
 ### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
 ### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
-## Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
-# Thank you for your interest in our program. Your participation is mandatory and appreciated.  
+### Thank you for your interest in our program. Your participation is mandatory and appreciated.  
 
